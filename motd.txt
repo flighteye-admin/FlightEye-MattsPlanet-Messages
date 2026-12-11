@@ -1,7 +1,8 @@
 # FlightEye - Matt's Planet Edition: message of the day
 # How to write a message: see README.md. Lines starting with # are ignored by the devices.
 #
-# Each message starts with "message=". The other lines are optional:
+# Each message starts with "message=". The other lines are optional.
+# Up to 12 messages can be listed; the first 5 that are in date are shown, in turn.
 #   from=   first day to show it (YYYY-MM-DD)
 #   until=  last day to show it (YYYY-MM-DD)
 #   runs=   all, or production run numbers such as 1 or 1,2
@@ -11,3 +12,8 @@
 # from=2027-01-01
 # until=2027-01-07
 # runs=all
+
+message=Merry Christmas from Matt's Planet!
+from=2026-12-01
+until=2026-12-31
+runs=1

@@ -27,13 +27,15 @@ runs=all
 - **until=** (optional) the last day to show it. After that day it disappears by itself.
 - **runs=** (optional) `all`, or the production run numbers it is for, such as `1` or `1,2`. Leave it out to send it to everyone.
 
-You can line up several messages: start each one with its own `message=` line. Devices show them in turn.
+You can line up several messages: start each one with its own `message=` line. Up to 12 can be listed and the first **5** that are in date are shown, in turn: on the start-up screen one after another, and in the weather line the next one every few minutes. (Messages waiting for their `from=` date don't count towards the 5.)
 
 Lines starting with `#` are notes and are ignored.
 
 To stop showing messages, delete the message lines (or put `#` in front of them).
 
 ## Good to know
+
+- Leave the **update** folder alone: it is the backup copy of the FlightEye software that the devices' recovery app uses.
 
 - Changes go to every device straight away, so check the spelling before you commit.
 - A device that is offline keeps showing the last messages it received.
