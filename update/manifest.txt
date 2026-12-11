@@ -1,0 +1,5 @@
+version=0.23.0
+size=1862288
+sha256=e44220131c4d8a5c0e42ee561c9b274804b32b2d4811b7413cc69cdde6245e75
+url=https://raw.githubusercontent.com/flighteye-admin/FlightEye-MattsPlanet-Messages/main/update/main-0.23.0.bin
+sig=MEQCIDtjRs3tfoXfgcLJB/HttRtqQ/n77e+WnMuoa2aFB0XaAiBvPkJ7xKZ3U1CtNyqCVMOzzE9eAUAKxW8ajvGEycsGug==
