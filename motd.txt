@@ -5,8 +5,6 @@ message=Thank you for supporting Matt's Planet.
 runs=1
 show=splash
 
-message=Merry Christmas from Matt's Planet!
-from=2026-12-01
-until=2026-12-31
+message=Hi Gene. You're a Genius!!!
 runs=1
 show=both
