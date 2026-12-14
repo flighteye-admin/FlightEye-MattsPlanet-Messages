@@ -10,7 +10,3 @@ from=2026-12-01
 until=2026-12-31
 runs=1
 show=both
-
-message=Test Screen. Test Screen
-runs=all
-show=both
