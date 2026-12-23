@@ -1,5 +1,5 @@
-version=1.0.14
-size=1981104
-sha256=a7ec64d89cf2cab43874f2300c993f18a5ec9aa1c3ff95000fd5844ef05459c5
-url=https://raw.githubusercontent.com/flighteye-admin/FlightEye-MattsPlanet-Messages/main/update/main-1.0.14.bin
-sig=MEUCIQDwkDtFZ9R/LEqYPd0K4YbC9pTcBxX/I+LUsF9kKuJxrwIgPyf0soqJMCs5OQOR0uVaFbD1wTFsu2f/5s1LQEu1QyA=
+version=1.0.15
+size=1985504
+sha256=64b32fd05aa4e8b8098a13e9cfbe0796db70b2dbfda555dc801a94a74ea7ecba
+url=https://raw.githubusercontent.com/flighteye-admin/FlightEye-MattsPlanet-Messages/main/update/main-1.0.15.bin
+sig=MEQCIF/A0vQby4cqVOVxVr1SA1b35kn07l0aZILXLI6ss9nIAiAvgDZvfken3O8l/FJSqwAidtDlHjraf4Q8iuuwbwucIQ==
